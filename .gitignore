@@ -22,3 +22,5 @@ temp_*
 *.tmp
 .DS_Store
 Thumbs.db
+dist/shorts/*.mp4
+dist/shorts/*.mp3
